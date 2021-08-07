@@ -97,7 +97,7 @@ Note:  Please disregard this work in progress until this note is gone.
 |	53	|	Count all people in household 	|	1, 10-13	|	11-16	|	-1	|	NULL	|	Any	|	0, 10-15, 18, 19, 34, 35	|
 |	54	|	Count households 	|	1, 10-13	|	11-16	|	-1	|	NULL	|	Any	|	0, 10-15, 18, 19, 34, 35	|
 |	55	|	Count of people with characteristic 	|	1, 10-13	|	11-16	|	-1	|	NULL	|	Any	|	50-82, subpops 53-71 of pops 50-52	|
-|	56	|	Count of bed nights by household characteristics	|	1	|	11-16	|	-1	|	NULL	|	Any	|	0, 1, 2	|
+|	56	|	Count of bed nights by household characteristics	|	1	|	11-16	|	-1	|	NULL	|	Any	|	0, 10, 11	|
 |	57	|	Count of bed nights by personal characteristics	|	1	|	11-16	|	-1	|	NULL	|	Any	|	50, 53	|
 ## DQ Counts															
 |	ReportRow	|	Row Description	|	Cohort	|	Universe	|	SystemPath	|	ProjectID	|	HHType	|	Population	|
@@ -106,4 +106,4 @@ Note:  Please disregard this work in progress until this note is gone.
 |	59	|	DQ count of enrollments that were exited after project operating end date	|	20	|	10	|	-1	|	Not NULL 	|	0	|	0	|
 |	60	|	DQ count of NbN enrollments without an exit date within 90 days of last bed night	|	20	|	10	|	-1	|	Not NULL 	|	0	|	0	|
 |	61	|	DQ count of NbN enrollments with an exit date that has no associated bed night on [ExitDate – 1 day]	|	20	|	10	|	-1	|	Not NULL 	|	0	|	0	|
-|	62	|	DQ count of enrollments without a valid EnrollmentCoC	|	10	|	10	|	-1	|	Not NULL	|	0	|	0	|
+|	62	|	DQ count of enrollments without a valid EnrollmentCoC	|	1	|	10	|	-1	|	Not NULL	|	0	|	0	|
