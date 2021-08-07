@@ -89,7 +89,7 @@ Note:  Please disregard this work in progress until this note is gone.
 |	53	|	Count all people in household by household characteristics	|	1, 10-13	|	10	|	-1	|	Not NULL	|	Any	|	0, 10-15, 18, 19, 34, 35	|
 |	54	|	Count households by household characteristics	|	1, 10-13	|	10	|	-1	|	Not NULL	|	Any	|	0, 10-15, 18, 19, 34, 35	|
 |	55	|	Count people by personal characteristics	|	1, 10-13	|	10	|	-1	|	Not NULL	|	Any	|	50, 53, 1178, 1179, 1278, 1279	|
-|	56	|	Count of bed nights by household characteristics	|	1	|	10	|	-1	|	Not NULL	|	Any	|	0, 1, 2	|
+|	56	|	Count of bed nights by household characteristics	|	1	|	10	|	-1	|	Not NULL	|	Any	|	0, 10, 11	|
 |	57	|	Count of bed nights by personal characteristics	|	1	|	10	|	-1	|	Not NULL	|	Any	|	50, 53	|
 ## AHAR Counts by Project Groups															
 |	ReportRow	|	Row Description	|	Cohort	|	Universe	|	SystemPath	|	ProjectID	|	HHType	|	Population	|
