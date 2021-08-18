@@ -22,6 +22,42 @@ The sample code is SQL, and written in SQL Server.  Originally, it was not inten
 
 As it has evolved since, some HMIS applications use (modified versions of) this code in their production environments.  There is absolutely no requirement to do so; however, it benefits from collaboration with HMIS developers across the country reviewing, identifying bugs, and improving it rather than working in a silo and reproducing effort.  
 
-# Getting Started
+# Dependencies
+In order to run the code as is, a user must have access to a SQL Server (or SQL Server Express) database with:
+* Permissions that allow creating and populating tables.  
+* Existing tables modeled after HMIS CSV FY2022 v1.1.
+In order to produce any results, there must be records in the tables / columns listed below.  Only records where DateDeleted is NULL are relevant.
+
+## Project Descriptor Data
+* hmis_Organization
+* hmis_Project 
+* hmis_Funder 
+* hmis_ProjectCoC
+* hmis_Inventory 
+
+## hmis_Client
+* PersonalID
+* DOB and DOBDataQuality
+* Race, Gender, and Ethnicity Data 
+* VeteranStatus
+
+## hmis_Enrollment 
+Limited to enrollments in ES/SH/TH/RRH/PSH projects and the following data:
+* EnrollmentID, ProjectID, HouseholdID, and RelationshipToHoH 
+* EntryDate and MoveInDate 
+* LivingSituation and LengthOfStay
+* PreviousStreetESSH, DateToStreetESSH, TimesHomelessPastThreeYears, MonthsHomelessPastThreeYears
+
+## hmis_EnrollmentCoC
+* InformationDate, EnrollmentID, HouseholdID, CoCCode
+
+## hmis_Services 
+* EnrollmentID and DateProvided for RecordType = 200 (bed nights for ES night-by-night enrollments)
+
+## hmis_HealthAndDV 
+* InformationDate, EnrollmentID, DomesticViolenceVictim, WhenOccurred, CurrentlyFleeing
+
+## hmis_Exit
+* ExitDate and Destination
 
 # Participation
