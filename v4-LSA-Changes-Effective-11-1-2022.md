@@ -1,5 +1,3 @@
-Note:  Please disregard this work in progress until this note is gone...
-
 LSA reporting for FY2021 is based on HMIS data consistent with the FY2022 HMIS Data Standards and the accompanying FY2022 HMIS CSV. 
 
 # LSA Dictionary Changes
